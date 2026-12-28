@@ -1,4 +1,4 @@
-"""One-sentence excuse: an umbrella folded inside-out, worn as a satellite dish."""
+"""One-sentence entry: an umbrella folded inside-out, worn as a satellite dish."""
 
 import os
 
