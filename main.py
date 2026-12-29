@@ -1,9 +1,9 @@
-"""One-sentence entry: an umbrella folded inside-out, worn as a satellite dish."""
+"""One-sentence entry: an umbrella folded inside-out, enrolled itself in the PTA and became treasurer."""
 
 import os
 
 
-ENTRY = "My umbrella folded inside-out at the bus stop, so I wore it as a satellite dish and received only rain."
+ENTRY = "At 6:40 by the school gate, my umbrella inverted and enrolled itself in the PTA; now it's treasurer and I'm banned from pickup."
 
 
 def main():
